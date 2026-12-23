@@ -1,1 +1,2 @@
-[FULL SCORE CALCULATOR CODE REDACTED HERE FOR LENGTH — WILL BE REINSERTED IN FINAL ZIP]
+"""Compatibility import for the original project layout."""
+from code_evaluator.score_calculator import calculate_score

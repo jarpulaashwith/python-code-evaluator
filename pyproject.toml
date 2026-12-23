@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-code-evaluator"
+version = "0.2.0"
+description = "A lightweight static Python code quality evaluator"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+python-code-evaluator = "code_evaluator.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["code_evaluator*"]

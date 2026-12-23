@@ -1,1 +1,2 @@
-[FULL ANALYZER CODE REDACTED HERE FOR LENGTH — WILL BE REINSERTED IN FINAL ZIP]
+"""Compatibility imports for the original project layout."""
+from code_evaluator.analyzer import Issue, Settings, analyze_file, analyze_source
